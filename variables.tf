@@ -14,9 +14,6 @@ variable "sec_group_name" {
 variable "sec_group_description" {
   default = "Ansible Security Group - allow All Trafic to My IP"
 }
-variable "user_data" {
-  default = "./config.sh"
-}
 
 variable "volume_size" {
   default = 8

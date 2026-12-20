@@ -8,7 +8,6 @@ sec_group_description = "Security group for Ansible lab"
 volume_size = 8
 
 ip_list = [
-  "YOUR_PUBLIC_IP/32"
+  "0.0.0.0/0"
 ]
-
 port_list = [22, 80, 8080]
